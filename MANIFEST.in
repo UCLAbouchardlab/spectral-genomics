@@ -1,0 +1,10 @@
+include pyproject.toml .gitattributes .gitignore .python-version
+recursive-include core *.py py.typed
+recursive-include tests *.py
+recursive-include examples *.py
+recursive-include provenance *.json *.zip
+prune .work
+prune .venv
+prune build
+prune dist
+global-exclude __pycache__ *.py[cod] *.so *.dll *.dylib

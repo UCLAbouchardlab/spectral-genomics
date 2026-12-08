@@ -1,0 +1,44 @@
+# Python environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Distribution and native build products
+build/
+dist/
+*.egg-info/
+*.egg
+*.whl
+*.so
+*.dylib
+*.dll
+*.pyd
+*.o
+*.obj
+
+# Local inputs, results, and scratch work
+.work/
+tmp/
+data/
+results/
+output/
+.ipynb_checkpoints/
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+.python-version.local
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
